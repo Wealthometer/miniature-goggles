@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 22:42:34
+environment: production
+
+service:
+  name: ayszlrmd
+  port: 3599
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 25
+  quality: excellent
