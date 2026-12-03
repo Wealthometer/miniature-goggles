@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 20:28:34
+environment: staging
+
+service:
+  name: udtwecyf
+  port: 3745
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 51
+  quality: excellent
