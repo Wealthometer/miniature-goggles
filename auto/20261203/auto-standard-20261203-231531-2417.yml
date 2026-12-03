@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 23:15:31
+environment: staging
+
+service:
+  name: yxahsvuo
+  port: 3072
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 58
+  quality: standard
