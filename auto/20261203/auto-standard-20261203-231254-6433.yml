@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 23:12:54
+environment: staging
+
+service:
+  name: ysdkpfim
+  port: 3071
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 46
+  quality: standard
