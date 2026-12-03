@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 22:28:42
+environment: development
+
+service:
+  name: blwjkhqg
+  port: 3974
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 15
+  quality: standard
