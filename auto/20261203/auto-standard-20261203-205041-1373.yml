@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 20:50:41
+environment: production
+
+service:
+  name: hwjklipd
+  port: 3702
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 35
+  quality: standard
