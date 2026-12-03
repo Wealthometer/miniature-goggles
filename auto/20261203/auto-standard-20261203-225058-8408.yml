@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 22:50:58
+environment: production
+
+service:
+  name: gvklphqu
+  port: 3727
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 17
+  quality: standard
