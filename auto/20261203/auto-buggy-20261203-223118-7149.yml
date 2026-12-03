@@ -1,0 +1,13 @@
+# Generated: 2026-12-03 22:31:18
+environment: development
+
+service:
+  name: anidbvhm
+  port: 3658
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 53
+  quality: buggy
