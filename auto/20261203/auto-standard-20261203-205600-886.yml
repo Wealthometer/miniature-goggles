@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 20:56:00
+environment: development
+
+service:
+  name: svgcdjrq
+  port: 3086
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 38
+  quality: standard
