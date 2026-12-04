@@ -1,0 +1,13 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T05:22:34",
+                     "branch":  "hotfix/fix-config-9867",
+                     "quality":  "buggy"
+                 },
+    "data":  {
+                 "id":  496,
+                 "type":  "user",
+                 "payload":  "uxqOKPtNTrgCoanLMeEWDdUSGQFHsImA",
+                 "priority":  3
+             }
+}
