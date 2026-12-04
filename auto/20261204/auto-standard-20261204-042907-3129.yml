@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 04:29:07
+environment: production
+
+service:
+  name: xnhtrule
+  port: 3532
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 55
+  quality: standard
