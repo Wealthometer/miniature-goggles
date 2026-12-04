@@ -1,0 +1,13 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T04:23:44",
+                     "branch":  "bugfix/update-handler-3021",
+                     "quality":  "buggy"
+                 },
+    "data":  {
+                 "id":  5791,
+                 "type":  "event",
+                 "payload":  "KyjBbhROieSDVFqNYkxdwLaGtCpnEJIU",
+                 "priority":  2
+             }
+}
