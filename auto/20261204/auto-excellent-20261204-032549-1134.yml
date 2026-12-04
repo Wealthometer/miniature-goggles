@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 03:25:49
+environment: production
+
+service:
+  name: jqfcwvpl
+  port: 3193
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 16
+  quality: excellent
