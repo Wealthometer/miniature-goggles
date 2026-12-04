@@ -1,0 +1,13 @@
+# Generated: 2026-12-04 04:40:04
+environment: staging
+
+service:
+  name: fwcsvntg
+  port: 3216
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 46
+  quality: buggy
